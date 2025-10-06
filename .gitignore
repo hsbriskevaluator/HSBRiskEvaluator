@@ -1,0 +1,14 @@
+.env
+.github_tokens
+# Python-generated files
+data
+cache
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
